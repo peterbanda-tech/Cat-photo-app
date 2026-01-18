@@ -1,0 +1,11 @@
+#Videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+#Media folders
+videos/
+media/
+assets/videos/
